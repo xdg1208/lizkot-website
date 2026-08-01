@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIZKOT PLACE — Where Spaces Come Alive</title>
+  <meta name="description" content="LIZKOT PLACE crafts interiors that tell your story — premium furniture, chandeliers, office decor and home accessories. Where Spaces Come Alive." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo" aria-label="LIZKOT PLACE home">LIZKOT PLACE<span>.</span></a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#values">About</a>
+        <a href="#categories">Collections</a>
+        <a href="#featured">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Reviews</a>
+      </nav>
+
+      <div class="navbar-right">
+        <a href="#newsletter" class="btn btn-outline btn-nav">Book Consultation</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile full-screen overlay menu -->
+  <div class="menu-overlay" id="mobileMenu" aria-hidden="true">
+    <button class="menu-close" id="menuClose" aria-label="Close menu"><i class="ri-close-line"></i></button>
+    <nav class="menu-links" aria-label="Mobile navigation">
+      <a href="#values">About</a>
+      <a href="#categories">Collections</a>
+      <a href="#featured">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#testimonials">Reviews</a>
+    </nav>
+    <div class="menu-footer">
+      <a href="#newsletter" class="btn btn-primary btn-menu-cta">Book Consultation</a>
+      <p>LIZKOT PLACE<span>.</span> — Where Spaces Come Alive.</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="pill animate-on-scroll">[ PREMIUM INTERIORS ]</span>
+          <h1 class="hero-title animate-on-scroll" data-delay="100">
+            Transform Your<br /><em>Space</em>, Transform<br />Your <span class="accent">Life.</span>
+          </h1>
+          <p class="hero-sub animate-on-scroll" data-delay="200">
+            Crafting interiors that tell your story, enhance your lifestyle, and transform
+            your living space into a sanctuary of comfort and elegance.
+          </p>
+
+          <div class="hero-product-row animate-on-scroll" data-delay="300">
+            <div class="hero-product-info">
+              <span class="hero-product-name" id="heroProductName">Signature Lounge Chair</span>
+              <span class="hero-product-price" id="heroProductPrice">₦1,450,000</span>
+            </div>
+            <div class="hero-arrows">
+              <button class="arrow-btn" id="heroPrev" aria-label="Previous product"><i class="ri-arrow-left-line"></i></button>
+              <button class="arrow-btn" id="heroNext" aria-label="Next product"><i class="ri-arrow-right-line"></i></button>
+            </div>
+          </div>
+
+          <div class="hero-ctas animate-on-scroll" data-delay="400">
+            <a href="#categories" class="btn btn-primary">Explore Collection <i class="ri-arrow-right-line"></i></a>
+            <a href="#projects" class="btn btn-text">View Lookbook</a>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-on-scroll" data-delay="200">
+          <span class="hero-watermark" aria-hidden="true"><span>LIZKOT PLACE</span></span>
+          <div class="hero-slides" id="heroSlides">
+            <div class="hero-slide active" data-name="Signature Lounge Chair" data-price="₦1,450,000">
+              <img src="assets/images/hero-1.jpg" alt="Signature Lounge Chair by LIZKOT PLACE" width="900" height="1352" />
+            </div>
+            <div class="hero-slide" data-name="Aria Velvet Sofa" data-price="₦2,850,000">
+              <img src="assets/images/hero-2.jpg" alt="Aria Velvet Sofa by LIZKOT PLACE" width="900" height="1352" />
+            </div>
+            <div class="hero-slide" data-name="Natura Oak Dining Table" data-price="₦1,975,000">
+              <img src="assets/images/hero-3.jpg" alt="Natura Oak Dining Table by LIZKOT PLACE" width="900" height="1352" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CATEGORIES ===================== -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="section-head categories-head">
+          <div class="animate-on-scroll">
+            <span class="pill">[ CATEGORIES ]</span>
+            <h2 class="section-title">Explore Our<br />Categories</h2>
+          </div>
+          <p class="section-intro animate-on-scroll" data-delay="150">
+            From statement lighting to bespoke pieces — everything you need to design a
+            home or office that feels unmistakably yours.
+          </p>
+        </div>
+
+        <div class="category-list">
+          <a class="category-row animate-on-scroll" href="#featured">
+            <span class="category-num">01</span>
+            <span class="category-thumb"><img src="assets/images/cat-living.jpg" alt="Living room category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Living Room</span>
+              <span class="category-count">Over 250 Products</span>
+            </span>
+            <span class="category-desc">Sofas, lounge chairs and coffee tables — crafted for spaces made to be lived in.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a class="category-row animate-on-scroll" href="#featured">
+            <span class="category-num">02</span>
+            <span class="category-thumb"><img src="assets/images/cat-bedroom.jpg" alt="Bedroom category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Bedroom</span>
+              <span class="category-count">Over 150 Products</span>
+            </span>
+            <span class="category-desc">Beds, wardrobes and soft lighting that turn rest into a daily ritual.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a class="category-row animate-on-scroll" href="#featured">
+            <span class="category-num">03</span>
+            <span class="category-thumb"><img src="assets/images/cat-office.jpg" alt="Office category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Office</span>
+              <span class="category-count">Over 100 Products</span>
+            </span>
+            <span class="category-desc">Desks, ergonomic seating and storage that make every workday productive.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a class="category-row animate-on-scroll" href="#featured">
+            <span class="category-num">04</span>
+            <span class="category-thumb"><img src="assets/images/cat-lighting.jpg" alt="Chandeliers and lighting category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Chandeliers &amp; Lighting</span>
+              <span class="category-count">Over 60 Products</span>
+            </span>
+            <span class="category-desc">Statement fixtures and ambient light that set the mood of every room.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a class="category-row animate-on-scroll" href="#featured">
+            <span class="category-num">05</span>
+            <span class="category-thumb"><img src="assets/images/cat-accessories.jpg" alt="Accessories and art category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Accessories &amp; Art</span>
+              <span class="category-count">Over 120 Products</span>
+            </span>
+            <span class="category-desc">Curated accents, sculptures and wall art for the final, finishing touch.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a class="category-row animate-on-scroll" href="#newsletter">
+            <span class="category-num">06</span>
+            <span class="category-thumb"><img src="assets/images/cat-custom.jpg" alt="Custom and bespoke category" loading="lazy" width="200" height="200" /></span>
+            <span class="category-main">
+              <span class="category-name">Custom &amp; Bespoke</span>
+              <span class="category-count">By Appointment</span>
+            </span>
+            <span class="category-desc">One-of-a-kind pieces designed and crafted entirely around your vision.</span>
+            <span class="category-cta">GO TO STORE <i class="ri-arrow-right-line"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CORE VALUES ===================== -->
+    <section class="values" id="values">
+      <div class="container">
+        <div class="section-head values-head">
+          <span class="pill animate-on-scroll">[ VALUES ]</span>
+          <h2 class="section-title animate-on-scroll" data-delay="150">Our Core Values</h2>
+        </div>
+
+        <div class="values-grid">
+          <ul class="values-col values-col-left">
+            <li class="value-item animate-on-scroll">
+              <i class="ri-heart-line value-icon"></i>
+              <div>
+                <h3>Customer Focus</h3>
+                <p>Your comfort and satisfaction are at the heart of our business model.</p>
+              </div>
+            </li>
+            <li class="value-item animate-on-scroll" data-delay="100">
+              <i class="ri-wallet-line value-icon"></i>
+              <div>
+                <h3>Affordability</h3>
+                <p>Luxury doesn't have to break the bank. We provide cost-effective options for everyone.</p>
+              </div>
+            </li>
+            <li class="value-item animate-on-scroll" data-delay="200">
+              <i class="ri-shield-check-line value-icon"></i>
+              <div>
+                <h3>Quality Assurance</h3>
+                <p>We handpick every piece to ensure it meets the highest quality standards.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="values-visual animate-on-scroll" data-delay="150">
+            <img class="values-img-main" src="assets/images/values-1.jpg" alt="LIZKOT PLACE curated interior" loading="lazy" width="600" height="800" />
+            <img class="values-img-accent" src="assets/images/values-2.jpg" alt="Interior detail by LIZKOT PLACE" loading="lazy" width="500" height="600" />
+          </div>
+
+          <ul class="values-col values-col-right">
+            <li class="value-item animate-on-scroll" data-delay="100">
+              <i class="ri-leaf-line value-icon"></i>
+              <div>
+                <h3>Sustainability</h3>
+                <p>Committed to eco-friendly practices, we only source materials from sustainable vendors.</p>
+              </div>
+            </li>
+            <li class="value-item animate-on-scroll" data-delay="200">
+              <i class="ri-tools-line value-icon"></i>
+              <div>
+                <h3>Craftsmanship</h3>
+                <p>Every piece is made with precision, care, and decades of expertise.</p>
+              </div>
+            </li>
+            <li class="value-item animate-on-scroll" data-delay="300">
+              <i class="ri-palette-line value-icon"></i>
+              <div>
+                <h3>Custom Design</h3>
+                <p>Your vision, your craftsmanship. We create unique decor tailored to your personal style.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PRODUCT ===================== -->
+    <section class="featured" id="featured">
+      <div class="container">
+        <div class="featured-card">
+          <div class="featured-media animate-on-scroll">
+            <div class="featured-slides" id="featuredSlides">
+              <div class="featured-slide active" data-name="Urban Chic Chandelier" data-price="₦3,499,999" data-desc="Designed to offer sleek aesthetics without compromising ambiance. The perfect centerpiece for any modern home.">
+                <img src="assets/images/featured-1.jpg" alt="Urban Chic Chandelier by LIZKOT PLACE" width="1200" height="1800" />
+              </div>
+              <div class="featured-slide" data-name="Lumière Crystal Pendant" data-price="₦2,450,000" data-desc="Sculpted glass and warm brass converge in a fixture that turns ordinary evenings into golden hours.">
+                <img src="assets/images/featured-2.jpg" alt="Lumiere Crystal Pendant by LIZKOT PLACE" width="1200" height="1500" />
+              </div>
+              <div class="featured-slide" data-name="Serene Linen Armchair" data-price="₦1,150,000" data-desc="A quiet statement in soft linen — generous proportions and deep comfort for slow mornings and long reads.">
+                <img src="assets/images/featured-3.jpg" alt="Serene Linen Armchair by LIZKOT PLACE" width="1200" height="1500" />
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info animate-on-scroll" data-delay="150">
+            <span class="pill">[ NEW ARRIVALS ]</span>
+            <h2 class="featured-name" id="featuredName">Urban Chic <em>Chandelier</em></h2>
+            <p class="featured-price" id="featuredPrice">₦3,499,999</p>
+            <p class="featured-desc" id="featuredDesc">
+              Designed to offer sleek aesthetics without compromising ambiance. The perfect
+              centerpiece for any modern home.
+            </p>
+
+            <div class="featured-dots" id="featuredDots" role="tablist" aria-label="Featured products"></div>
+
+            <div class="featured-actions">
+              <button class="btn btn-outline wishlist-btn" id="wishlistBtn">
+                <i class="ri-heart-line" id="wishlistIcon"></i>
+                <span id="wishlistText">Add to Wishlist</span>
+              </button>
+              <a href="#newsletter" class="btn btn-primary">Buy Product <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SIGNATURE PROJECTS ===================== -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-head projects-head">
+          <div class="animate-on-scroll">
+            <span class="pill">[ PROJECTS ]</span>
+            <h2 class="section-title">Our Signature<br />Projects</h2>
+          </div>
+          <div class="projects-meta animate-on-scroll" data-delay="150">
+            <p class="section-intro">A curated selection of pieces and spaces designed by the LIZKOT PLACE studio.</p>
+            <span class="drag-hint"><i class="ri-drag-move-2-line"></i> Drag to explore</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-track-wrap animate-on-scroll">
+        <div class="projects-track" id="projectsTrack">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/project-1.jpg" alt="The Natura Table — minimalist oak dining table" loading="lazy" width="800" height="1000" />
+            </div>
+            <div class="project-overlay">
+              <span class="project-num">/01</span>
+              <h3 class="project-name">The Natura Table</h3>
+              <p class="project-desc">Minimalist oak dining table</p>
+            </div>
+            <button class="project-expand" aria-label="View The Natura Table"><i class="ri-arrow-right-up-line"></i></button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/project-2.jpg" alt="Luxurious Elegant Credenza — mid-century sideboard" loading="lazy" width="800" height="1000" />
+            </div>
+            <div class="project-overlay">
+              <span class="project-num">/02</span>
+              <h3 class="project-name">Luxurious Elegant Credenza</h3>
+              <p class="project-desc">Mid-century sideboard</p>
+            </div>
+            <button class="project-expand" aria-label="View Luxurious Elegant Credenza"><i class="ri-arrow-right-up-line"></i></button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/project-3.jpg" alt="Orion Modular Sofa — configurable comfort seating" loading="lazy" width="800" height="1000" />
+            </div>
+            <div class="project-overlay">
+              <span class="project-num">/03</span>
+              <h3 class="project-name">Orion Modular Sofa</h3>
+              <p class="project-desc">Configurable comfort seating</p>
+            </div>
+            <button class="project-expand" aria-label="View Orion Modular Sofa"><i class="ri-arrow-right-up-line"></i></button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/project-4.jpg" alt="Lumiere Chandelier — crystal cascading ceiling light" loading="lazy" width="800" height="1000" />
+            </div>
+            <div class="project-overlay">
+              <span class="project-num">/04</span>
+              <h3 class="project-name">Lumière Chandelier</h3>
+              <p class="project-desc">Crystal cascading ceiling light</p>
+            </div>
+            <button class="project-expand" aria-label="View Lumiere Chandelier"><i class="ri-arrow-right-up-line"></i></button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/project-5.jpg" alt="Ruxton Home Office — complete ergonomic office setup" loading="lazy" width="800" height="1000" />
+            </div>
+            <div class="project-overlay">
+              <span class="project-num">/05</span>
+              <h3 class="project-name">Ruxton Home Office</h3>
+              <p class="project-desc">Complete ergonomic office setup</p>
+            </div>
+            <button class="project-expand" aria-label="View Ruxton Home Office"><i class="ri-arrow-right-up-line"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head testimonials-head">
+          <span class="pill animate-on-scroll">[ TESTIMONIALS ]</span>
+          <h2 class="section-title animate-on-scroll" data-delay="100">Hear From Our Satisfied Customers</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <figure class="testimonial-card animate-on-scroll">
+            <div class="testimonial-top">
+              <img class="testimonial-avatar" src="assets/images/avatar-an.svg" alt="Adaeze Nwosu" width="96" height="96" />
+              <figcaption>
+                <span class="testimonial-name">Adaeze Nwosu</span>
+                <span class="testimonial-location">Akure, Ondo State</span>
+              </figcaption>
+            </div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <blockquote>
+              "I was sceptical about buying furniture online, but LIZKOT PLACE exceeded my expectations. From the quality of the woodwork to the finishing, everything is top-notch — my living room has never looked this good."
+            </blockquote>
+          </figure>
+
+          <figure class="testimonial-card animate-on-scroll" data-delay="100">
+            <div class="testimonial-top">
+              <img class="testimonial-avatar" src="assets/images/avatar-tb.svg" alt="Tunde Bakare" width="96" height="96" />
+              <figcaption>
+                <span class="testimonial-name">Tunde Bakare</span>
+                <span class="testimonial-location">Lagos, Lagos State</span>
+              </figcaption>
+            </div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <blockquote>
+              "What stood out was LIZKOT PLACE's commitment to sustainability and quality. It's rare to find a company that balances both so well. My office pieces are built to last."
+            </blockquote>
+          </figure>
+
+          <figure class="testimonial-card animate-on-scroll" data-delay="200">
+            <div class="testimonial-top">
+              <img class="testimonial-avatar" src="assets/images/avatar-ce.svg" alt="Chioma Eze" width="96" height="96" />
+              <figcaption>
+                <span class="testimonial-name">Chioma Eze</span>
+                <span class="testimonial-location">Abuja, FCT</span>
+              </figcaption>
+            </div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <blockquote>
+              "The chandelier I ordered is absolutely stunning — it completely transformed my dining room. Delivery to Abuja was fast and the packaging was flawless."
+            </blockquote>
+          </figure>
+
+          <figure class="testimonial-card animate-on-scroll" data-delay="300">
+            <div class="testimonial-top">
+              <img class="testimonial-avatar" src="assets/images/avatar-eo.svg" alt="Emeka Okonkwo" width="96" height="96" />
+              <figcaption>
+                <span class="testimonial-name">Emeka Okonkwo</span>
+                <span class="testimonial-location">Port Harcourt, Rivers State</span>
+              </figcaption>
+            </div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <blockquote>
+              "Outstanding customer service and breathtaking pieces. My office has never looked this professional and elegant. I've already referred three of my friends."
+            </blockquote>
+          </figure>
+        </div>
+
+<!-- Full-width CTA banner -->
+        <div class="cta-banner animate-on-scroll">
+          <img class="cta-banner-bg" src="assets/images/cta-banner.jpg" alt="" aria-hidden="true" loading="lazy" width="1600" height="900" />
+          <div class="cta-banner-overlay"></div>
+          <div class="cta-banner-content">
+            <span class="pill pill-light">[ DESIGN WITH US ]</span>
+            <h3>Uncover the Potential<br />of Your Space</h3>
+            <a href="#categories" class="btn btn-primary btn-lg">Shop Now <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="newsletter" id="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-text animate-on-scroll">
+          <h2>Sign Up for Our Newsletter</h2>
+          <p>Be the first to discover new arrivals, exclusive offers and design inspiration — delivered straight to your inbox.</p>
+        </div>
+        <div class="newsletter-form-wrap animate-on-scroll" data-delay="150">
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" />
+              <button type="submit" class="btn btn-primary btn-subscribe">Subscribe</button>
+            </div>
+            <p class="form-error" id="newsletterError" role="alert" aria-live="polite"></p>
+          </form>
+          <p class="form-success" id="newsletterSuccess" aria-live="polite">Thank you! You're on the list. <i class="ri-check-line"></i></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo logo-footer">LIZKOT PLACE<span>.</span></a>
+          <p class="footer-tagline">Where Spaces Come Alive. Crafting interiors that tell your story.</p>
+          <p class="footer-address"><i class="ri-map-pin-line"></i> 17 Oba Adesida Road, Akure, Ondo State, Nigeria</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Quick links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#values">About Us</a>
+          <a href="#categories">Products</a>
+          <a href="#projects">Projects</a>
+          <a href="#newsletter">Careers</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Services links">
+          <h4>Services</h4>
+          <a href="#newsletter">FAQ</a>
+          <a href="#newsletter">Return Policy</a>
+          <a href="#newsletter">Shipping Info</a>
+          <a href="#newsletter">Contact Us</a>
+          <a href="#newsletter">Book Consultation</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Legal links">
+          <h4>Legal</h4>
+          <a href="#newsletter">Privacy Policy</a>
+          <a href="#newsletter">Cookie Policy</a>
+          <a href="#newsletter">Terms and Conditions</a>
+          <a href="#newsletter">Accessibility</a>
+        </nav>
+
+        <div class="footer-col footer-follow">
+          <h4>Follow Us</h4>
+          <a href="#"><i class="ri-instagram-line"></i> @LIZKOT PLACE.interiors</a>
+          <a href="#"><i class="ri-twitter-x-line"></i> @LIZKOT PLACEHome</a>
+          <a href="#"><i class="ri-youtube-line"></i> LIZKOT PLACE Official</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LIZKOT PLACE. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="to-top" id="toTop" aria-label="Scroll to top"><i class="ri-arrow-up-line"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
